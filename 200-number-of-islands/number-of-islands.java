@@ -21,6 +21,7 @@ class Solution {
          return false;
     }
    static void dfs( char [][]rid,  int i,int j , int n,int m ,int[][] val){
+         val[i][j] = 1;
          int x[]={-1,1,0,0};
          int y[]={0,0,-1,1};
          for( int k=0;k<4;k++){
